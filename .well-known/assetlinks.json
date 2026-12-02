@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.impala.jarvisapproval",
+      "sha256_cert_fingerprints": [
+        "29:0E:31:2A:46:B8:7F:48:F0:CD:8F:A1:77:3E:4B:C6:5C:43:34:08:C2:7C:1E:C5:07:B9:65:6E:D2:27:CA:CA"
+      ]
+    }
+  }
+]
